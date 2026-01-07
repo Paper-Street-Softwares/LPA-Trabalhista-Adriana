@@ -131,11 +131,11 @@ function StepsNovoTemplate({ colorMode }) {
                         {item.stepNumber}
                       </div>
                       <div className="pt-2">
-                        <h3
+                        <h1
                           className={`text-xl font-bold font-mainFont mb-2 ${text}`}
                         >
                           {item.cardTitle}
-                        </h3>
+                        </h1>
                         <p
                           className={`text-sm font-secondFont font-light ${textOpacity}`}
                         >

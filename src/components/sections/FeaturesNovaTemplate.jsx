@@ -171,11 +171,11 @@ function FeaturesNovaTemplate({ colorMode }) {
                       >
                         {feature.icon}
                       </div>
-                      <h3
+                      <h1
                         className={`font-mainFont font-bold text-lg mb-2 ${text} ${hoverTextCard} transition-all`}
                       >
                         {feature.title}
-                      </h3>
+                      </h1>
                       <p
                         className={`text-sm font-secondFont font-light ${textOpacity} ${hoverTextCard} opacity-80 transition-all`}
                       >

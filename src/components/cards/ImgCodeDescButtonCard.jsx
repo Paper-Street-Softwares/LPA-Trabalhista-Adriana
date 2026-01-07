@@ -21,9 +21,9 @@ export default function ImgCodeDescButtonCard(props) {
       <p className="font-medium text-left font-mainFont text-paragraph3 text-quaternary">
         Código: {code}
       </p>
-      <h3 className="font-medium text-left text-colorBlack font-mainFont text-paragraph3">
+      <h1 className="font-medium text-left text-colorBlack font-mainFont text-paragraph3">
         Descrição
-      </h3>
+      </h1>
       <p className="text-left font-mainFont text-paragraph3 text-quaternary">
         {description}
       </p>

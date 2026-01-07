@@ -18,12 +18,12 @@ export default function CardNews({ img, title, subtitle, link }) {
           >
             {title}
           </h1>
-          <h2
+          <h1
             className="text-paragraph2 desktop2:text-paragraph3 mb-[32px] text-colorBlack/60 leading-[18px] desktop1:leading-[21px]  "
             title="blogSubtitle"
           >
             {subtitle}
-          </h2>
+          </h1>
           <div className="flex ">
             <BlogButton
               removeAnchor={true}

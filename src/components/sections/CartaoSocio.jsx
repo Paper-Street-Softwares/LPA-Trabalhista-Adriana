@@ -169,9 +169,9 @@ function CartaoSocio() {
                       className="rounded-[5px] m-auto mb-6"
                     />
                   </div>
-                  <h3 className="text-center font-secondFont font-bold text-paragraph5">
+                  <h1 className="text-center font-secondFont font-bold text-paragraph5">
                     {socio.empresa}
-                  </h3>
+                  </h1>
                   <div className="flex flex-col font-medium text-center gap-2 w-full ">
                     <p className="text-paragraph1 text-black font-medium font-secondFont">
                       Conheça a Empresa:
@@ -190,12 +190,12 @@ function CartaoSocio() {
                   <h1 className="text-paragraph5 font-bold font-mainFont">
                     {socio.nome} {socio.sobrenome}
                   </h1>
-                  <h3 className="text-center font-secondFont text-paragraph5 mt-2">
+                  <h1 className="text-center font-secondFont text-paragraph5 mt-2">
                     {socio.função}
-                  </h3>
-                  <h3 className="text-center font-secondFont font-medium text-paragraph3 mt-2">
+                  </h1>
+                  <h1 className="text-center font-secondFont font-medium text-paragraph3 mt-2">
                     {socio.oab}
-                  </h3>
+                  </h1>
                 </div>
 
                 <hr className="border-b-2 border-black/20 " />

@@ -1,14 +1,14 @@
-import PropTypes from "prop-types";
+import PropTypes from 'prop-types'
 
 export default function ImgCodeDescCard(props) {
-  const { img, description, code, alt } = props;
+  const { img, description, code, alt } = props
 
   ImgCodeDescCard.propTypes = {
     img: PropTypes.any,
     description: PropTypes.any,
     code: PropTypes.any,
     alt: PropTypes.any,
-  };
+  }
 
   return (
     <div className="w-full phone3:w-[46%] tablet1:w-[47%] tablet2:w-[30.5%] desktop1:w-[30.6%] desktop3:w-[31%] bg-bgSectionLight p-[15px] rounded-[10px] flex flex-col gap-[10px]">
@@ -18,12 +18,12 @@ export default function ImgCodeDescCard(props) {
       <p className="font-medium text-left font-mainFont text-paragraph3 text-quaternary">
         Código: {code}
       </p>
-      <h3 className="font-medium text-left text-colorBlack font-mainFont text-paragraph3">
+      <h1 className="font-medium text-left text-colorBlack font-mainFont text-paragraph3">
         Descrição
-      </h3>
+      </h1>
       <p className="text-left font-mainFont text-paragraph3 text-quaternary">
         {description}
       </p>
     </div>
-  );
+  )
 }
