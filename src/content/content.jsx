@@ -1,12 +1,12 @@
-import logo from '../assets/imgs/logo/logo.webp'
-import heroDefaultImg from '../assets/imgs/hero/lawHero.webp'
-import imgFeatures from '../assets/imgs/features/imgServices.webp'
+import logo from "../assets/imgs/logo/logo.webp";
+import heroDefaultImg from "../assets/imgs/hero/lawHero.webp";
+import imgFeatures from "../assets/imgs/features/imgServices.webp";
 
-import aboutImg from '../assets/imgs/about/aboutImg.webp'
+import aboutImg from "../assets/imgs/about/aboutImg.webp";
 
 // import aboutSocialImg from '../assets/imgs/about/aboutSocial.webp'
 
-import imgSteps from '../assets/imgs/steps/imgSteps.webp'
+import imgSteps from "../assets/imgs/steps/imgSteps.webp";
 
 import {
   Baby,
@@ -18,31 +18,31 @@ import {
   LucideIdCard,
   Scale,
   X,
-} from 'lucide-react'
-import { Users } from 'lucide-react'
-import { FileText } from 'lucide-react'
+} from "lucide-react";
+import { Users } from "lucide-react";
+import { FileText } from "lucide-react";
 
-const currentYear = new Date().getFullYear()
+const currentYear = new Date().getFullYear();
 
 export const infos = {
-  name: 'Dra. Adriana Sereno',
-  email: 'contato', // Email desejado pelo cliente
-  emailSecundario: 'A_Definir', // Email desejado pelo cliente
-  domain: 'serenoadvocacia.com.br', // Sem "www"
+  name: "Dra. Adriana Sereno",
+  email: "contato", // Email desejado pelo cliente
+  emailSecundario: "A_Definir", // Email desejado pelo cliente
+  domain: "serenoadvocacia.com.br", // Sem "www"
   phone: {
-    ddd: '21',
-    firstPart: '99453', // Apenas os 5 primeiros números (incluindo o 9)
-    secondPart: '8118', // Apenas os 4 últimos números
+    ddd: "21",
+    firstPart: "99453", // Apenas os 5 primeiros números (incluindo o 9)
+    secondPart: "8118", // Apenas os 4 últimos números
   },
   phoneSecundario: {
-    ddd: 'A_Definir',
-    firstPart: 'A_Definir', // Apenas os 5 primeiros números (incluindo o 9)
-    secondPart: 'A_Definir', // Apenas os 4 últimos números
+    ddd: "A_Definir",
+    firstPart: "A_Definir", // Apenas os 5 primeiros números (incluindo o 9)
+    secondPart: "A_Definir", // Apenas os 4 últimos números
   },
   phoneTerciario: {
-    ddd: 'A_Definir',
-    firstPart: 'A_Definir', // Apenas os 5 primeiros números (incluindo o 9)
-    secondPart: 'A_Definir', // Apenas os 4 últimos números
+    ddd: "A_Definir",
+    firstPart: "A_Definir", // Apenas os 5 primeiros números (incluindo o 9)
+    secondPart: "A_Definir", // Apenas os 4 últimos números
   },
   endereco: (
     <div>
@@ -69,18 +69,18 @@ export const infos = {
     </div>
   ),
   obs: <span className="italic">A Definir</span>,
-  instagramProfile: '', // Sem o @
-  facebookProfile: '',
-  linkeDinProfile: '',
-  x: '',
-  tiktokProfile: '',
+  instagramProfile: "", // Sem o @
+  facebookProfile: "",
+  linkeDinProfile: "",
+  x: "",
+  tiktokProfile: "",
 
   whatsappDefaultMessage:
-    'Olá! Vim através do site de vocês e gostaria de tirar umas dúvidas.',
+    "Olá! Vim através do site de vocês e gostaria de tirar umas dúvidas.",
   whatsChatDefaultMessage:
-    'Gostaria de falar conosco agora mesmo? Clque abaixo 👇',
-  slogan: '',
-}
+    "Gostaria de falar conosco agora mesmo? Clque abaixo 👇",
+  slogan: "",
+};
 
 const content = {
   texts: {
@@ -94,28 +94,28 @@ const content = {
         alt: `Logomarca ${infos.name}`,
       },
       menuItems: [
-        'Início',
-        'Serviços',
-        'Sobre',
-        'Perguntas',
+        "Início",
+        "Serviços",
+        "Sobre",
+        "Perguntas",
         // 'Blog',
         // 'Perguntas',
         // 'Mapa',
       ],
-      menuId: ['home', 'feature', 'about', 'faq'],
-      ariaLabel: 'Botão de Contato',
-      ctaButtonText: 'Contato',
-      ctaButtonTextResponsive: 'Contato',
+      menuId: ["home", "feature", "about", "faq"],
+      ariaLabel: "Botão de Contato",
+      ctaButtonText: "Contato",
+      ctaButtonTextResponsive: "Contato",
     },
     hero: {
-      miniTag: 'ADVOGADA TRABALHISTA',
-      FirstPartTitle: 'Precisa de uma Advogada ',
+      miniTag: "ADVOGADA TRABALHISTA",
+      FirstPartTitle: "Precisa de uma Advogada ",
       DestaquePartTitle: (
         <p>
           <span className="italic relative inline-block">Trabalhista</span>
         </p>
       ),
-      SecondPartTitle: '?',
+      SecondPartTitle: "?",
       subtitle: (
         <p>
           Dra. Adriana Sereno é especialista em Direito Trabalhista e Direito
@@ -123,58 +123,58 @@ const content = {
         </p>
       ),
       heroDefaultImage: heroDefaultImg, // img da pessoa mobile
-      alt: 'Imagem ilustrativa da Seção Início',
+      alt: "Imagem ilustrativa da Seção Início",
       ctaButtonAriaLabel:
-        'Botão para chamada de ação para contato pelo whatsapp',
-      ctaButtonText: 'Falar com a Dra. Adriana Sereno',
-      ctaButtonTextSecondary: 'A_Definir',
+        "Botão para chamada de ação para contato pelo whatsapp",
+      ctaButtonText: "Falar com a Dra. Adriana Sereno",
+      ctaButtonTextSecondary: "A_Definir",
       obsHero: {
         icon: <LucideIdCard />,
         iconTwo: <LucideIdCard />,
-        text: 'Atendimento preferencialmente on-line.',
-        textTwo: '',
+        text: "Atendimento preferencialmente on-line.",
+        textTwo: "",
       },
-      secondaryCta: 'Contato',
+      secondaryCta: "Contato",
       images: {
         static: {
           img: {},
-          alt: '',
+          alt: "",
         },
         slide1: {
           img: {},
-          alt: '',
+          alt: "",
         },
         slide2: {
           img: {},
-          alt: '',
+          alt: "",
         },
         slide3: {
           img: {},
-          alt: '',
+          alt: "",
         },
       },
     },
     features: {
-      miniTag: 'ÁREA DE ATUAÇÃO',
+      miniTag: "ÁREA DE ATUAÇÃO",
       title: (
         <h1>
-          Especialista em Direito do{' '}
+          Especialista em Direito do{" "}
           <span className="destaque italic font-light"> Trabalho</span>
         </h1>
       ),
       subtitle:
-        'Atuação estratégica, técnica e ágil para defender seus direitos trabalhistas, garantir verbas justas e proteger sua segurança profissional do início ao fim do processo.',
+        "Atuação estratégica, técnica e ágil para defender seus direitos trabalhistas, garantir verbas justas e proteger sua segurança profissional do início ao fim do processo.",
       imgFeatures: imgFeatures,
-      alt: 'imagem representativa da Seção Serviços',
-      titleMessageFeature: '100%',
-      subtitleMessageFeature: 'pelo direito do trabalhador',
+      alt: "imagem representativa da Seção Serviços",
+      titleMessageFeature: "100%",
+      subtitleMessageFeature: "pelo direito do trabalhador",
       cards: {
         card1: {
           // title: 'Demissão por justa causa',
-          title: 'BPC LOAS',
+          title: "Demissão por justa causa",
 
           subtitle:
-            'Análise criteriosa para reverter injustiças e garantir seus direitos na rescisão.',
+            "Análise criteriosa para reverter injustiças e garantir seus direitos na rescisão.",
           description: (
             <div>
               A_Definir
@@ -184,13 +184,13 @@ const content = {
             </div>
           ),
           icon: <Gavel />,
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
         card2: {
-          title: 'Trabalho sem anotação da carteira',
+          title: "Trabalho sem anotação da carteira",
           subtitle:
-            'Atuação para reconhecer o vínculo e assegurar todos os direitos trabalhistas.',
+            "Atuação para reconhecer o vínculo e assegurar todos os direitos trabalhistas.",
           description: (
             <div>
               A_Definir
@@ -200,13 +200,13 @@ const content = {
             </div>
           ),
           icon: <FileText />,
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
         card3: {
-          title: 'Direitos da gestante',
+          title: "Direitos da gestante",
           subtitle:
-            'Proteção à estabilidade, salário-maternidade e demais garantias legais.',
+            "Proteção à estabilidade, salário-maternidade e demais garantias legais.",
           description: (
             <div>
               A_Definir <br />
@@ -215,13 +215,13 @@ const content = {
             </div>
           ),
           icon: <Baby />,
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
         card4: {
-          title: 'Direitos do empregado doméstico',
+          title: "Direitos do empregado doméstico",
           subtitle:
-            'Defesa completa dos direitos previstos em lei para o trabalho doméstico.',
+            "Defesa completa dos direitos previstos em lei para o trabalho doméstico.",
           description: (
             <div>
               A_Definir
@@ -231,13 +231,13 @@ const content = {
             </div>
           ),
           icon: <Home />,
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
         card5: {
           title: <p>Adicionais (periculosidade, insalubridade, noturno)</p>,
           subtitle:
-            'Cobrança correta dos adicionais devidos conforme sua atividade.',
+            "Cobrança correta dos adicionais devidos conforme sua atividade.",
           description: (
             <div>
               A_Definir
@@ -264,13 +264,13 @@ const content = {
               <path d="M12 18V6" />
             </svg>
           ),
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
         card6: {
-          title: 'Verbas rescisórias, não pagas ou pagas a menor',
+          title: "Verbas rescisórias, não pagas ou pagas a menor",
           subtitle:
-            'Atuação para recuperar valores e evitar prejuízos na demissão.',
+            "Atuação para recuperar valores e evitar prejuízos na demissão.",
           description: (
             <div>
               A_Definir
@@ -280,48 +280,48 @@ const content = {
             </div>
           ),
           icon: <Scale />,
-          buttonLabelModal: 'Fale Conosco',
-          buttonLabel: 'Saiba Mais',
+          buttonLabelModal: "Fale Conosco",
+          buttonLabel: "Saiba Mais",
         },
       },
       moreFeatures: {
         card1: {
-          ico: 'A_Definir',
-          title: 'A_Definir',
-          subtitle: 'A_Definir',
+          ico: "A_Definir",
+          title: "A_Definir",
+          subtitle: "A_Definir",
         },
         card2: {
-          ico: 'A_Definir',
-          title: 'A_Definir',
-          subtitle: 'A_Definir',
+          ico: "A_Definir",
+          title: "A_Definir",
+          subtitle: "A_Definir",
         },
         card3: {
-          ico: 'A_Definir',
-          title: 'A_Definir',
-          subtitle: 'A_Definir',
+          ico: "A_Definir",
+          title: "A_Definir",
+          subtitle: "A_Definir",
         },
       },
     },
     maps: {
-      minitag: 'A_Definir',
-      title: 'A_Definir',
-      subtitle: 'A_Definir',
-      embedsrc: 'A_Definir',
+      minitag: "A_Definir",
+      title: "A_Definir",
+      subtitle: "A_Definir",
+      embedsrc: "A_Definir",
     },
     about: {
       imagem: {
         img: aboutImg,
-        alt: 'Imagem ilustrativa da Seção Sobre',
+        alt: "Imagem ilustrativa da Seção Sobre",
       },
-      miniTag: 'QUEM É A DRA. ADRIANA SERENO',
-      FirstPartTitle: 'Minha',
+      miniTag: "QUEM É A DRA. ADRIANA SERENO",
+      FirstPartTitle: "Minha",
       DestaquePartTitle: (
         <p>
-          <span className="italic"> trajetória</span>{' '}
+          <span className="italic"> trajetória</span>{" "}
         </p>
       ),
-      SecondPartTitle: '',
-      subtitle: '',
+      SecondPartTitle: "",
+      subtitle: "",
       paragraph: (
         <div>
           Sou Adriana Sereno, advogada especialista com 15 anos de experiência
@@ -334,7 +334,7 @@ const content = {
           acessibilidade e compromisso com resultados, está no lugar certo.
         </div>
       ),
-      buttonModalLabelAbout: 'Continuar lendo',
+      buttonModalLabelAbout: "Continuar lendo",
       modal: (
         <p className="text-mutedForeground font-secondFont">
           A_Definir
@@ -346,34 +346,34 @@ const content = {
           A_Definir
         </p>
       ),
-      paragraphModalCta: 'Entre em contato',
-      titleModal: 'A_Definir',
-      ctaButtonAriaLabel: 'Botão para entrar em contato',
-      ctaButtonText: 'Entre em contato',
+      paragraphModalCta: "Entre em contato",
+      titleModal: "A_Definir",
+      ctaButtonAriaLabel: "Botão para entrar em contato",
+      ctaButtonText: "Entre em contato",
       aboutSocial: {
         img: {
           // img: aboutSocialImg,
           alt: `Foto do Instagram do ${infos.name}`,
-          altDefault: 'Imagem ilustrativa da Seção de Redes Sociais',
+          altDefault: "Imagem ilustrativa da Seção de Redes Sociais",
         },
-        miniTag: 'REDES SOCIAIS',
-        title: 'Conecte-se conosco',
+        miniTag: "REDES SOCIAIS",
+        title: "Conecte-se conosco",
         subtitle:
-          'Aproveite nossas redes sociais para mantermos contato e ficar por dentro dos lançamentos, novidades e atualizações do mercado imobiliário.',
+          "Aproveite nossas redes sociais para mantermos contato e ficar por dentro dos lançamentos, novidades e atualizações do mercado imobiliário.",
         paragraph: <p></p>,
-        labelInstagram: 'Siga-nos no Instagram',
-        labelFacebook: 'Siga-nos no Facebook',
-        labelLinkedin: 'Siga-nos no LinkedIn',
-        labelX: 'Siga-nos no X',
-        labelTiktok: 'Siga-nos no Tik Tok',
-        labelYoutube: 'Siga-nos no Youtube',
+        labelInstagram: "Siga-nos no Instagram",
+        labelFacebook: "Siga-nos no Facebook",
+        labelLinkedin: "Siga-nos no LinkedIn",
+        labelX: "Siga-nos no X",
+        labelTiktok: "Siga-nos no Tik Tok",
+        labelYoutube: "Siga-nos no Youtube",
       },
     },
     ctaSecondary: {
-      miniTag: 'FALE CONOSCO',
+      miniTag: "FALE CONOSCO",
       title: <h1>Seus direitos trabalhistas não podem esperar.</h1>,
       subtitle:
-        'Demissões, verbas não pagas e abusos no trabalho exigem orientação jurídica imediata. Fale conosco e entenda quais são seus direitos agora.',
+        "Demissões, verbas não pagas e abusos no trabalho exigem orientação jurídica imediata. Fale conosco e entenda quais são seus direitos agora.",
       subtitleDireita: (
         <p className="gap-3 flex font-mainFont opacity-60 mt-1">
           <span>E N T R E </span> E M <span>C O N T A T O</span> V I A
@@ -382,45 +382,45 @@ const content = {
       titleDireita: (
         <h1 className="text-title5 my-3 font-mainFont">WhatsApp</h1>
       ),
-      ctaButtonText: 'Falar com a Advogada',
+      ctaButtonText: "Falar com a Advogada",
       ctaButtonAriaLabel:
-        'Botão para chamada de ação para contato pelo whatsapp',
+        "Botão para chamada de ação para contato pelo whatsapp",
     },
     steps: {
-      miniTag: 'PASSO A PASSO',
+      miniTag: "PASSO A PASSO",
       title: (
         <h1>
           Como <span className="destaque italic font-light"> cuidamos</span> do
           seu direito trabalhista?
         </h1>
       ),
-      subtitle: '',
+      subtitle: "",
       img: imgSteps,
-      alt: 'Imagem ilustrativa da Seção Passo a Passo',
+      alt: "Imagem ilustrativa da Seção Passo a Passo",
       cards: {
         card1: {
           stepNumber: 1,
-          cardTitle: 'Análise Inicial do Caso',
+          cardTitle: "Análise Inicial do Caso",
           cardDescription:
-            'Entendimento rápido da sua situação de trabalho e das medidas necessárias para proteger seus direitos desde o início.',
+            "Entendimento rápido da sua situação de trabalho e das medidas necessárias para proteger seus direitos desde o início.",
         },
         card2: {
           stepNumber: 2,
-          cardTitle: 'Análise de Documentos e Provas',
+          cardTitle: "Análise de Documentos e Provas",
           cardDescription:
-            'Exame detalhado de contratos, recibos, jornada e demais provas para identificar irregularidades e oportunidades de defesa.',
+            "Exame detalhado de contratos, recibos, jornada e demais provas para identificar irregularidades e oportunidades de defesa.",
         },
         card3: {
           stepNumber: 3,
-          cardTitle: 'Estratégia Jurídica',
+          cardTitle: "Estratégia Jurídica",
           cardDescription:
-            'Definição da melhor estratégia trabalhista, com foco em segurança, clareza e melhores resultados.',
+            "Definição da melhor estratégia trabalhista, com foco em segurança, clareza e melhores resultados.",
         },
         card4: {
           stepNumber: 4,
-          cardTitle: 'Atuação no Processo ou Acordo',
+          cardTitle: "Atuação no Processo ou Acordo",
           cardDescription:
-            'Atuação firme em audiências e negociações, buscando acordo justo ou decisão favorável.',
+            "Atuação firme em audiências e negociações, buscando acordo justo ou decisão favorável.",
         },
       },
     },
@@ -434,32 +434,32 @@ const content = {
     //   blogLink: 'mauromoncao.wordpress.com', //sem "https://"
     // },
     faq: {
-      miniTag: 'TIRE SUAS DÚVIDAS',
-      title: 'Perguntas Frequentes',
-      subtitle: 'Confira as perguntas abaixo para esclarecer suas dúvidas. ',
+      miniTag: "TIRE SUAS DÚVIDAS",
+      title: "Perguntas Frequentes",
+      subtitle: "Confira as perguntas abaixo para esclarecer suas dúvidas. ",
       questions: {
         question1: {
-          question: 'Fui demitido, tenho direito a receber algum valor?',
+          question: "Fui demitido, tenho direito a receber algum valor?",
           answer:
-            'Na maioria dos casos, sim. Mesmo na demissão, o trabalhador pode ter direito a verbas rescisórias como saldo de salário, férias, 13º, FGTS e multa. Cada situação precisa ser analisada.',
+            "Na maioria dos casos, sim. Mesmo na demissão, o trabalhador pode ter direito a verbas rescisórias como saldo de salário, férias, 13º, FGTS e multa. Cada situação precisa ser analisada.",
         },
         question2: {
-          question: 'Trabalhei sem carteira assinada. Tenho direitos?',
+          question: "Trabalhei sem carteira assinada. Tenho direitos?",
           answer:
-            'Sim. A falta de registro não retira seus direitos. É possível reconhecer o vínculo e receber todos os valores previstos em lei.',
+            "Sim. A falta de registro não retira seus direitos. É possível reconhecer o vínculo e receber todos os valores previstos em lei.",
         },
         question3: {
-          question: 'Quanto tempo tenho para entrar com uma ação trabalhista?',
+          question: "Quanto tempo tenho para entrar com uma ação trabalhista?",
           answer:
-            'O prazo é de até 2 anos após o fim do contrato, podendo cobrar direitos referentes aos últimos 5 anos de trabalho.',
+            "O prazo é de até 2 anos após o fim do contrato, podendo cobrar direitos referentes aos últimos 5 anos de trabalho.",
         },
         question4: {
-          question: 'Preciso pagar algo para iniciar o processo?',
+          question: "Preciso pagar algo para iniciar o processo?",
           answer:
-            'A análise inicial é feita para avaliar seu caso e explicar custos, riscos e possibilidades de forma clara e transparente.',
+            "A análise inicial é feita para avaliar seu caso e explicar custos, riscos e possibilidades de forma clara e transparente.",
         },
       },
-      paragraph: 'Clique aqui caso tenha mais dúvidas',
+      paragraph: "Clique aqui caso tenha mais dúvidas",
     },
     // team: {
     //   miniTag: 'A_Definir',
@@ -729,13 +729,13 @@ const content = {
     // },
     footer: {
       copyrightLine: ` ${currentYear} - ${infos.name} - Todos os direitos reservados`,
-      footerDivulgacaoText: 'Gostaria de ter um site como este? Clique aqui',
-      midSectionName: 'Até mais',
+      footerDivulgacaoText: "Gostaria de ter um site como este? Clique aqui",
+      midSectionName: "Até mais",
       footerText:
-        'Agradecemos sua visita! Esperamos que em breve você se torne nosso cliente e desfrute de todos os benefícios que oferecemos.',
-      footerSocialText: 'Siga a gente nas redes sociais:',
-      footerNavegacaoText: 'NAVEGAÇÃO',
-      desenvolvidoPor: 'Desenvolvido com excelência por Paper Street',
+        "Agradecemos sua visita! Esperamos que em breve você se torne nosso cliente e desfrute de todos os benefícios que oferecemos.",
+      footerSocialText: "Siga a gente nas redes sociais:",
+      footerNavegacaoText: "NAVEGAÇÃO",
+      desenvolvidoPor: "Desenvolvido com excelência por Paper Street",
       privacidade: (
         <div class="phone3:max-w-3xl mx-auto tablet1:px-6 text-gray-900 leading-relaxed font-secondFont">
           <h1 class="text-3xl font-bold mb-6">Política de Privacidade</h1>
@@ -761,7 +761,7 @@ const content = {
 
           <ul class="list-disc ml-6 mb-6 space-y-2">
             <li>
-              <strong>Autoridade Nacional de Proteção de Dados (ANPD):</strong>{' '}
+              <strong>Autoridade Nacional de Proteção de Dados (ANPD):</strong>{" "}
               órgão responsável pela fiscalização e aplicação da LGPD.
             </li>
 
@@ -968,9 +968,9 @@ const content = {
         </div>
       ),
       pontos: {
-        ponto1: 'Profissionalismo',
-        ponto2: 'Experiência',
-        ponto3: 'Resultados',
+        ponto1: "Profissionalismo",
+        ponto2: "Experiência",
+        ponto3: "Resultados",
       },
     },
     // socios: {
@@ -1042,15 +1042,15 @@ const content = {
       year: currentYear,
       footerexpediente: infos.expediente,
       obsFooter: infos.obs,
-      footerNavegacaoText: 'NAVEGAÇÃO',
-      footerDivulgacaoText: 'Gostaria de ter um site como este? Clique aqui',
+      footerNavegacaoText: "NAVEGAÇÃO",
+      footerDivulgacaoText: "Gostaria de ter um site como este? Clique aqui",
     },
   },
-}
+};
 
 export const abstractions = {
   titleModal: <strong>{content.texts.about.title}</strong>,
   subtitleModal: <strong>{content.texts.about.subtitle}</strong>,
-}
+};
 
-export default content
+export default content;
